@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "197297177843",
+    "firebase_url": "https://project-4433859586165675205-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "project-4433859586165675205",
+    "storage_bucket": "project-4433859586165675205.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197297177843:android:a2eca21f38f828480e6386",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbwvJhzybLvEtxCdUloS8bmebfKrb_1Ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197297177843:android:d73baa58cda68a550e6386",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbwvJhzybLvEtxCdUloS8bmebfKrb_1Ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
